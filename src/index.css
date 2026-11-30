@@ -1,0 +1,38 @@
+/* Font loaded via preconnected <link> in index.html to prevent render-blocking waterfall */
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: #1a3022;
+  background: #f7f8f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #1a3022;
+  --forest: #275b3b;
+  --leaf: #75a85d;
+  --cream: #f7f8f1;
+  --line: #dce5d6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  font: inherit;
+}

@@ -1,0 +1,70 @@
+.captcha-challenge {
+    min-width: 0;
+}
+
+.captcha-challenge-code-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.captcha-challenge-code {
+    min-width: 156px;
+    padding: 8px 14px;
+    color: #173a25;
+    border: 1px solid #cbdcc4;
+    border-radius: 4px;
+    background:
+        repeating-linear-gradient(-12deg, transparent 0 8px, rgba(39, 91, 59, .08) 9px 10px),
+        #f3f7ef;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    line-height: 1.2;
+    text-decoration: line-through;
+    user-select: none;
+}
+
+.captcha-challenge-refresh {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    color: #275b3b;
+    border: 1px solid #d5e2ce;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.captcha-challenge-refresh:focus-visible {
+    outline: 3px solid rgba(117, 168, 93, .55);
+    outline-offset: 2px;
+}
+
+.captcha-challenge label {
+    min-width: 0;
+    display: flex;
+    flex: 1 1 100%;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.captcha-challenge input {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.buy-form .captcha-challenge label {
+    flex-basis: 100%;
+}
+
+.captcha-challenge-error {
+    margin: 8px 0 0;
+    color: #a32121;
+    font-size: 12px;
+    line-height: 1.5;
+}
