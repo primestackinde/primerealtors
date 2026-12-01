@@ -70,6 +70,15 @@ describe('edge dispatch: static routes', () => {
     expect(context.next).toHaveBeenCalledTimes(1)
     expect(await response.text()).toBe('<html>asset</html>')
   })
+
+  it('passes static images under /blog/ straight through untouched', async () => {
+    const context = makeContext('webp-bytes')
+    const response = await handler(request('/blog/why-investing-open-plots-hyderabad.webp'), context)
+
+    expect(response.status).toBe(200)
+    expect(context.next).toHaveBeenCalledTimes(1)
+    expect(await response.text()).toBe('webp-bytes')
+  })
 })
 
 describe('edge dispatch: Instagram feed', () => {

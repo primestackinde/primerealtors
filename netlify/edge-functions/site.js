@@ -18,12 +18,18 @@ import { handleSitemap } from './lib/sitemapHandler.js'
  * comes from `context.next()` (the SPA + the `/*` rewrite), so what a browser
  * executes is exactly what `npm run build` produced.
  */
+const FILE_LIKE = /\.[a-z0-9]+$/i
+
 export default async function handler(request, context) {
   const { pathname } = new URL(request.url)
 
   if (pathname === '/api/instagram') return handleInstagramFeed(request)
 
   if (pathname === '/sitemap.xml') return handleSitemap(request, context)
+
+  if (pathname.startsWith('/assets/') || FILE_LIKE.test(pathname)) {
+    return context.next()
+  }
 
   if (pathname === '/news-update' || pathname.startsWith('/news-update/')) {
     return handleLegacyBlog(request)
